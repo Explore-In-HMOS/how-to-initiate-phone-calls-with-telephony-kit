@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/how-to-initiate-phone-calls-with-telephony-kit/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # How to Initiate Phone Calls with Telephony Kit
 This sample shows how to implement Telephony Kit to make calls. It implements the makeCall() API to navigate to the built-in call dial of the device.
